@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+database/*.db*
+database/.app.lock
+backups/*
+!backups/.gitkeep
+logs/
+demo/
+images/products/*
+!images/products/.gitkeep
+dist/
+build/
+*.zip
